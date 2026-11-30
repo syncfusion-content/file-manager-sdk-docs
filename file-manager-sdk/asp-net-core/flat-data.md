@@ -28,15 +28,15 @@ Event Name | Description
 
 ## Local data
 
-The File Manager can be populated with local data that contains the array of [FileSystemData](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.FileManager.FileManager.html#Syncfusion_EJ2_FileManager_FileManager_FileSystemData) objects with [`parentId`](https://ej2.syncfusion.com/documentation/api/file-manager/filedata#parentid) mapping.
+The File Manager can be populated with local data that contains the array of [FileSystemData](https://help.syncfusion.com/cr/aspnetcore-js2/Syncfusion.EJ2.FileManager.FileManager.html#Syncfusion_EJ2_FileManager_FileManager_FileSystemData) objects with `parentId` mapping.
 
 To render the root-level folder, specify the `parentId` as null, or there is no need to specify the `parentId` in the array of `FileSystemData` objects.
 
-In addition to [`parentId`](https://ej2.syncfusion.com/documentation/api/file-manager/filedata#parentid), the following properties of the [`fileData`](https://ej2.syncfusion.com/documentation/api/file-manager/filedata) interface are used to maintain and render the folder hierarchy correctly:
+In addition to `parentId`, the following properties of the `fileData` interface are used to maintain and render the folder hierarchy correctly:
 
-* [`hasChild`](https://ej2.syncfusion.com/documentation/api/file-manager/filedata#haschild) - Indicates whether a folder contains child folders and determines whether the expand/collapse icon is displayed in the navigation pane. Setting this to `true` renders the expand arrow next to the folder node in the tree view; set it to `false` for leaf folders and folders containing only files.
-* [`filterPath`](https://ej2.syncfusion.com/documentation/api/file-manager/filedata#filterpath) - Specifies the parent folder path used to organize and filter items within the hierarchy.
-* [`isFile`](https://ej2.syncfusion.com/documentation/api/file-manager/filedata#isfile) - Indicates whether the item represents a file (`true`) or a folder (`false`).
+* `hasChild` - Indicates whether a folder contains child folders and determines whether the expand/collapse icon is displayed in the navigation pane. Setting this to `true` renders the expand arrow next to the folder node in the tree view; set it to `false` for leaf folders and folders containing only files.
+* `filterPath` - Specifies the parent folder path used to organize and filter items within the hierarchy.
+* `isFile` - Indicates whether the item represents a file (`true`) or a folder (`false`).
 
 The `type` field in the flat data source must not be `null`. This field identifies whether the item is a file or a folder, and it also specifies the file type.
 
