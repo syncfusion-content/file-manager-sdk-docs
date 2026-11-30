@@ -12,7 +12,7 @@ appliesto: UI Component Suite, File Manager SDK
 
 # Flat Data in JavaScript File Manager
 
-The File Manager uses a flat data object as an array of JavaScript objects for rendering, eliminating the need to define [`ajaxSettings`](../api/file-manager#ajaxsettings) url. To load a folder data as an array of JavaScript objects, use the File Manager control's [`fileSystemData`](../api/file-manager#filesystemdata) property with a type of [`fileData`](../api/file-manager/fileData) interface. This means you no longer need to use a separate service provider, as you can integrate services like Google, Amazon, Azure, and others directly into your JavaScript code using the FileManager's action events. For example, you can integrate Google Drive by following the [Google Drive API Quickstart guide for JavaScript](https://developers.google.com/drive/api/quickstart/js).
+The File Manager uses a flat data object as an array of JavaScript objects for rendering, eliminating the need to define [`ajaxSettings`](../api/file-manager#ajaxsettings) url. To load a folder data as an array of JavaScript objects, use the File Manager control's [`fileSystemData`](../api/file-manager#filesystemdata) property with a type of [`fileData`](../api/file-manager/fileData) interface. This means you no longer need to use a separate service provider, as you can integrate services like Google, Amazon, Azure, and others directly into your JavaScript code using the FileManager's action events. For example, you can integrate Google Drive by following the [Google Drive API Quick start guide for JavaScript](https://developers.google.com/drive/api/quickstart/js).
 
 **Event Information**
 
