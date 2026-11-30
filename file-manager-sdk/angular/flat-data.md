@@ -45,6 +45,12 @@ The File Manager can be populated with local data by providing an array of [file
 **Nested Folders and Files:**
 - For child items, set the `parentId` to match the `id` of the parent folder.
 
+In addition to [parentId](https://ej2.syncfusion.com/angular/documentation/api/file-manager/fileData#parentid), the following properties of the [fileData](https://ej2.syncfusion.com/angular/documentation/api/file-manager/fileData) interface are used to maintain and render the folder hierarchy correctly:
+
+* [hasChild](https://ej2.syncfusion.com/angular/documentation/api/file-manager/fileData#haschild) - Indicates whether a folder contains child folders and determines whether the expand/collapse icon is displayed in the navigation pane. Setting this to `true` renders the expand arrow next to the folder node in the tree view; set it to `false` (or omit) for leaf folders and folders containing only files.
+* [filterPath](https://ej2.syncfusion.com/angular/documentation/api/file-manager/fileData#filterpath) - Specifies the parent folder path used to organize and filter items within the hierarchy.
+* [isFile](https://ej2.syncfusion.com/angular/documentation/api/file-manager/fileData#isfile) - Indicates whether the item represents a file (`true`) or a folder (`false`).
+
 {% tabs %}
 {% highlight ts tabtitle="app.component.ts" %}
 {% include code-snippet/file-manager-sdk/angular/flat-data-cs1/src/app.component.ts %}
