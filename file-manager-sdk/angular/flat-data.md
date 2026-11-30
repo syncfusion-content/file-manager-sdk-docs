@@ -11,7 +11,7 @@ appliesto: UI Component Suite, File Manager SDK
 
 # Flat Data in Angular File Manager
 
-The File Manager component supports using flat JSON data as an array of objects for rendering files and folders without requiring a backend service. This approach eliminates the need to define an [ajaxSettings](https://ej2.syncfusion.com/angular/documentation/api/file-manager#ajaxsettings) URL and allows for client-side data manipulation.
+The File Manager component supports using flat JSON data as an array of objects for rendering files and folders without requiring a back-end service. This approach eliminates the need to define an [ajaxSettings](https://ej2.syncfusion.com/angular/documentation/api/file-manager#ajaxsettings) URL and allows for client-side data manipulation.
 ## Implementing Flat JSON Data Binding
 To bind flat JSON data to the File Manager:
 
