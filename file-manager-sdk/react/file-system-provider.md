@@ -841,14 +841,18 @@ N> To learn more about file actions that can be performed with OneDrive file sys
 
 ## Django file system provider
 
+### Introduction to Django
+
 The Django file system provider serves the server's file system to the React File Manager. It supports reading files, retrieving file details, downloading and uploading files, creating folders, deleting, copying, moving, and renaming files and folders, and searching.
 
 ### Prerequisites
 
+Before you integrate the Django file system provider with the React File Manager component, ensure you have:
+
 - Python 3 and `pip`.
 - Django, Django REST Framework, `django-cors-headers`, and `uvicorn`.
 
-### Setting up the Django provider
+### Back end Setup
 
 Clone the [Django file system provider](https://github.com/SyncfusionExamples/django-file-provider), install its dependencies, and start the sample application:
 
@@ -860,9 +864,11 @@ cd sample
 python -m uvicorn sample.asgi:application --port 8000
 ```
 
-### Configuring the React File Manager
+> **Note:** This Django provider for the React File Manager component is intended for demonstration and evaluation only. Before using it, consult your security team and complete a security review.
 
-Set the `url`, `downloadUrl`, `uploadUrl`, and `getImageUrl` properties in [`ajaxSettings`](https://ej2.syncfusion.com/react/documentation/api/file-manager/index-default#ajaxsettings) to the Django provider endpoints. The example below connects to a provider running locally on port `8000`.
+### Configuring File Manager UI
+
+After starting the Django application, it will be hosted at `http://localhost:8000`. Map the [`ajaxSettings`](https://ej2.syncfusion.com/react/documentation/api/file-manager/index-default#ajaxsettings) property of the File Manager component to the Django provider endpoints to manage files and folders.
 
 {% raw %}
 
@@ -890,7 +896,5 @@ export default App;
 ```
 
 {% endraw %}
-
-> **Note:** This Django provider for the React File Manager component is intended for demonstration and evaluation only. Before using it, consult your security team and complete a security review.
 
 N> To learn more about file actions that can be performed with Django file system provider, refer to this [link](https://github.com/SyncfusionExamples/django-file-provider#key-features).
