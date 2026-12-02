@@ -12,7 +12,7 @@ appliesto: UI Component Suite, File Manager SDK
 
 # Flat Data in JavaScript File Manager
 
-The File Manager uses a flat data object as an array of JavaScript objects for rendering, eliminating the need to define [`ajaxSettings`](../api/file-manager#ajaxsettings) url. To load a folder data as an array of JavaScript objects, use the File Manager control's [`fileSystemData`](../api/file-manager#filesystemdata) property with a type of [`fileData`](../api/file-manager/fileData) interface. This means you no longer need to use a separate service provider, as you can integrate services like Google, Amazon, Azure, and others directly into your JavaScript code using the FileManager's action events. For example, you can integrate Google Drive by following the [Google Drive API Quickstart guide for JavaScript](https://developers.google.com/drive/api/quickstart/js).
+The File Manager uses a flat data object as an array of JavaScript objects for rendering, eliminating the need to define [`ajaxSettings`](../api/file-manager#ajaxsettings) url. To load a folder data as an array of JavaScript objects, use the File Manager control's [`fileSystemData`](../api/file-manager#filesystemdata) property with a type of [`fileData`](../api/file-manager/fileData) interface. This means you no longer need to use a separate service provider, as you can integrate services like Google, Amazon, Azure, and others directly into your JavaScript code using the FileManager's action events. For example, you can integrate Google Drive by following the [Google Drive API Quick start guide for JavaScript](https://developers.google.com/drive/api/quickstart/js).
 
 **Event Information**
 
@@ -33,6 +33,12 @@ Event Name | Description
 The FileManager can be populated with local data that contains the array of `fileData` interface objects with [`parentId`](../api/file-manager/fileData#parentid)  mapping.
 
 To render the root-level folder, specify the `parentId` as null, or there is no need to specify the `parentId` in the array of `fileData` interface objects.
+
+In addition to [`parentId`](../api/file-manager/fileData#parentid), the following properties of the [`fileData`](../api/file-manager/fileData) interface are used to maintain and render the folder hierarchy correctly:
+
+* [`hasChild`](../api/file-manager/fileData#haschild) - Indicates whether a folder contains child folders and determines whether the expand/collapse icon is displayed in the navigation pane. Setting this to `true` renders the expand arrow next to the folder node in the tree view; set it to `false` (or omit) for leaf folders and folders containing only files.
+* [`filterPath`](../api/file-manager/fileData#filterpath) - Specifies the parent folder path used to organize and filter items within the hierarchy.
+* [`isFile`](../api/file-manager/fileData#isfile) - Indicates whether the item represents a file (`true`) or a folder (`false`).
 
 {% if page.publishingplatform == "typescript" %}
 
