@@ -26,6 +26,7 @@ The following file providers are added in EJ2 File Manager component.
 * [Firebase Realtime Database file system provider](#firebase-file-system-provider)
 * [IBM Cloud Object Storage provider](#ibm-cloud-object-storage-file-provider)
 * [OneDrive file system provider](#onedrive-file-system-provider)
+* [Django file system provider](#django-file-system-provider)
 
 ## Physical file system provider
 
@@ -866,17 +867,26 @@ Set the `url`, `downloadUrl`, `uploadUrl`, and `getImageUrl` properties in [`aja
 {% raw %}
 
 ```tsx
-const hostUrl = 'http://localhost:8000/';
+import { FileManagerComponent } from '@syncfusion/ej2-react-filemanager';
 
-<FileManagerComponent
-    id="file"
-    ajaxSettings={{
-        url: hostUrl + 'api/DjangoProvider/FileOperations',
-        downloadUrl: hostUrl + 'api/DjangoProvider/Download',
-        uploadUrl: hostUrl + 'api/DjangoProvider/Upload',
-        getImageUrl: hostUrl + 'api/DjangoProvider/GetImage'
-    }}
-/>
+function App() {
+    const hostUrl = 'http://localhost:8000/';
+
+    return (
+        <div className="control-section">
+            <FileManagerComponent
+                id="file"
+                ajaxSettings={{
+                    url: hostUrl + 'api/DjangoProvider/FileOperations',
+                    downloadUrl: hostUrl + 'api/DjangoProvider/Download',
+                    uploadUrl: hostUrl + 'api/DjangoProvider/Upload',
+                    getImageUrl: hostUrl + 'api/DjangoProvider/GetImage'
+                }}
+            />
+        </div>
+    );
+}
+export default App;
 ```
 
 {% endraw %}
