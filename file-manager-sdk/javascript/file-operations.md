@@ -25,7 +25,7 @@ The following table summarizes the core file operations and their functions.
 |search|Search for items matching a search string within the current directory and its children.|
 |details|Retrieve details for the selected item(s).|
 |copy|Copy the selected files or folders.|
-|move|Cut (move) the selected files or folders.|
+|move|Cut (move) the selected files or folders. See [Move](./move).|
 |upload|Upload files to the current path or directory.|
 |download|Download files from the server; multiple files may be returned as a ZIP archive.|
 

@@ -26,7 +26,7 @@ The File Manager component allows customizing features such as context menu, sea
 
 ## Context menu customization
 
-Context menu settings—such as the items displayed for files, folders, and layout interactions, as well as visibility—can be customized using the [`contextMenuSettings`](../api/file-manager#contextmenusettings) property.
+Context menu settings—such as the items displayed for files, folders, and layout interactions, as well as visibility—can be customized using the [`contextMenuSettings`](../api/file-manager#contextmenusettings) property. For the Move command, see [Move](./move).
 
 {% if page.publishingplatform == "typescript" %}
 
