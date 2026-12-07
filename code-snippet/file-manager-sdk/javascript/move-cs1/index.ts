@@ -28,14 +28,22 @@ let filemanagerInstance: FileManager = new FileManager({
 // render initialized File Manager
 filemanagerInstance.appendTo('#filemanager');
 
-// Triggers before the items are moved. Set args.cancel to true to stop the move.
+// Triggers before the move operation starts.
 function onBeforeMove(args: MoveEventArgs) {
-    console.log('Moving to ' + args.targetPath);
-    if (args.targetPath === '/Documents/') {
-        args.cancel = true;
-    }
+    console.log('beforeMove triggered', {
+        itemData: args.itemData,
+        path: args.path,
+        targetPath: args.targetPath,
+        isCopy: args.isCopy
+    });
+    // Set args.cancel = true to prevent the move operation.
 }
-// Triggers after the items are moved.
+// Triggers after the move operation completes successfully.
 function onMove(args: MoveEventArgs) {
-    console.log('Moved ' + args.itemData.length + ' item(s) to ' + args.targetPath);
+    console.log('move triggered', {
+        itemData: args.itemData,
+        path: args.path,
+        targetPath: args.targetPath,
+        isCopy: args.isCopy
+    });
 }

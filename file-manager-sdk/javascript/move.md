@@ -68,8 +68,8 @@ Move is included in the default toolbar items and in the default context menu fo
 
 ## Events
 
-* [`beforeMove`](../api/file-manager#beforemove) - Triggered before the items are moved. Set `args.cancel` to `true` to stop the move.
-* [`move`](../api/file-manager#move) - Triggered after the items are moved to the destination.
+* [`beforeMove`](../api/file-manager#beforemove) - Triggered before the move operation starts. Inspect the event arguments or set `args.cancel` to `true` inside `beforeMove` to prevent the move operation.
+* [`move`](../api/file-manager#move) - Triggered after a move operation completes successfully and the items are relocated to the destination.
 
 Both events provide the following arguments:
 
@@ -82,7 +82,7 @@ Both events provide the following arguments:
 |targetData|Details of the destination folder.|
 |isCopy|Indicates whether the action is a copy. It is `false` for Move.|
 
-See the API reference for the complete argument list. The sample above cancels any move whose destination is `/Documents/` and logs the moved items in `move`.
+See the API reference for the complete argument list. In the sample above, both `beforeMove` and `move` log their event arguments to the console so you can verify the event lifecycle.
 
 ## Localization
 
