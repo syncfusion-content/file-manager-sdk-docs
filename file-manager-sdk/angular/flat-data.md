@@ -11,7 +11,7 @@ appliesto: UI Component Suite, File Manager SDK
 
 # Flat Data in Angular File Manager
 
-The File Manager component supports using flat JSON data as an array of objects for rendering files and folders without requiring a backend service. This approach eliminates the need to define an [ajaxSettings](https://ej2.syncfusion.com/angular/documentation/api/file-manager#ajaxsettings) URL and allows for client-side data manipulation.
+The File Manager component supports using flat JSON data as an array of objects for rendering files and folders without requiring a back-end service. This approach eliminates the need to define an [ajaxSettings](https://ej2.syncfusion.com/angular/documentation/api/file-manager#ajaxsettings) URL and allows for client-side data manipulation.
 ## Implementing Flat JSON Data Binding
 To bind flat JSON data to the File Manager:
 
@@ -44,6 +44,12 @@ The File Manager can be populated with local data by providing an array of [file
 
 **Nested Folders and Files:**
 - For child items, set the `parentId` to match the `id` of the parent folder.
+
+In addition to [parentId](https://ej2.syncfusion.com/angular/documentation/api/file-manager/fileData#parentid), the following properties of the [fileData](https://ej2.syncfusion.com/angular/documentation/api/file-manager/fileData) interface are used to maintain and render the folder hierarchy correctly:
+
+* [hasChild](https://ej2.syncfusion.com/angular/documentation/api/file-manager/fileData#haschild) - Indicates whether a folder contains child folders and determines whether the expand/collapse icon is displayed in the navigation pane. Setting this to `true` renders the expand arrow next to the folder node in the tree view; set it to `false` (or omit) for leaf folders and folders containing only files.
+* [filterPath](https://ej2.syncfusion.com/angular/documentation/api/file-manager/fileData#filterpath) - Specifies the parent folder path used to organize and filter items within the hierarchy.
+* [isFile](https://ej2.syncfusion.com/angular/documentation/api/file-manager/fileData#isfile) - Indicates whether the item represents a file (`true`) or a folder (`false`).
 
 {% tabs %}
 {% highlight ts tabtitle="app.component.ts" %}
