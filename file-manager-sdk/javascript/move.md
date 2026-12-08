@@ -69,16 +69,18 @@ Move is included in the default toolbar items and in the default context menu fo
 ## Events
 
 * [`beforeMove`](../api/file-manager#beforemove) - Triggered before the move operation starts. Inspect the event arguments or set `args.cancel` to `true` inside `beforeMove` to prevent the move operation.
-* [`move`](../api/file-manager#move) - Triggered after a move operation completes successfully and the items are relocated to the destination.
+* [`move`](../api/file-manager#move) - Triggered after the server responds to the move request (including when the server reports items with the same name, before the duplicate-name prompt).
+
+> `beforeMove` and `move` are not specific to the **Move** command: they also fire for Cut/Copy and Paste, and for drag and drop, with `isCopy` set to `true` for Copy. A handler that should only react to Move cannot tell the Move dialog apart from Cut and Paste.
 
 Both events provide the following arguments:
 
 |Argument|Description|
 |----|----|
-|cancel|Set to `true` in `beforeMove` to cancel the operation.|
+|cancel|Available in `beforeMove` only. Set to `true` to cancel the operation.|
 |itemData|Details of the items being moved.|
 |path|Current folder path.|
-|targetPath|Destination folder path.|
+|targetPath|Destination folder path in `beforeMove`. In `move`, when using the Move dialog, `targetPath` reflects the source folder rather than the destination.|
 |targetData|Details of the destination folder.|
 |isCopy|Indicates whether the action is a copy. It is `false` for Move.|
 
@@ -86,7 +88,7 @@ See the API reference for the complete argument list. In the sample above, both 
 
 ## Localization
 
-The following keys customize the Move texts. See [Localization](./localization) for the other keys.
+The following keys customize the Move texts and the duplicate-name prompt. See [Localization](./localization) for the other keys.
 
 |Key|Default text|
 |----|----|
@@ -95,7 +97,14 @@ The following keys customize the Move texts. See [Localization](./localization) 
 |Header-Move|Move {0} item to {1}|
 |Button-Move|Move|
 |Move-Folder-Empty|No folders available|
+|Header-Duplicate|File/Folder exists|
+|Content-Duplicate-Single|Moving 1 item from {0} to {1}.|
+|Content-Duplicate-Single-Detail|The destination already has a file named {0}.|
+|Content-Duplicate-Multiple|Moving {0} items from {1} to {2}.|
+|Content-Duplicate-Multiple-Detail|The destination contains {0} files with identical names.|
 |Button-MoveAndRename|Move and rename|
+|Button-Skip|Skip|
+|Button-Cancel|Cancel|
 
 ## Notes and limitations
 
