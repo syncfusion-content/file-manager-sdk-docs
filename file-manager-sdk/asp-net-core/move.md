@@ -30,7 +30,7 @@ The following behavior applies in the dialog:
 
 ## Configuration
 
-Move is included in the default toolbar items and in the default context menu for files and folders. To show or hide it, add or remove `Move` in the `toolbarSettings.items`, `contextMenuSettings.file`, and `contextMenuSettings.folder` properties.
+Move is included in the default toolbar items and in the default context menu for files and folders. To show or hide it, add or remove `Move` in the `toolbarSettings` and `contextMenuSettings` properties.
 
 ## Events
 
