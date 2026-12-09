@@ -24,7 +24,7 @@ The following table represents the basic operations available in the File Manage
 |search|Searches for items matching the search string in the current and child directories.|
 |details|Gets the detail of the selected item(s) from the file server.|
 |copy|Copy the selected file or folder in the file system.|
-|move|Cut the selected file or folder in the file server.|
+|move|Cut the selected file or folder in the file server. See [Move](./move).|
 |upload|Upload files to the current path or directory in the file system.|
 |download|Downloads the file from the server and the multiple files can be downloaded as ZIP files.|
 

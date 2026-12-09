@@ -26,7 +26,7 @@ The following table outlines the fundamental operations supported by the File Ma
 |search|Searches for items matching the specified criteria in current and child directories.|
 |details|Retrieves detailed information about selected item(s) from the file server.|
 |copy|Copies selected files or folders in the file system.|
-|move|Cuts selected files or folders for relocation in the file server.|
+|move|Cuts selected files or folders for relocation in the file server. See [Move](./move).|
 |upload|Uploads files to the current directory in the file system.|
 |download|Downloads selected files from the server (multiple files are downloaded as ZIP files).|
 

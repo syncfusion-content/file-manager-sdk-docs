@@ -24,7 +24,7 @@ The following table lists the basic operations available in the File Manager and
 | search | Searches for items that match the search string in the current and child directories. |
 | details | Retrieves details for the selected item(s) from the file server. |
 | copy | Copies the selected file or folder. |
-| move | Moves (cuts) the selected file or folder. |
+| move | Moves (cuts) the selected file or folder. See [Move](./move). |
 | upload | Uploads files to the current path or directory. |
 | download | Downloads files; multiple files can be downloaded as a ZIP archive. |
 
