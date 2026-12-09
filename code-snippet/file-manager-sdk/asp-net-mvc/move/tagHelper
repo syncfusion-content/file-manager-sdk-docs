@@ -1,0 +1,44 @@
+@{
+    string[] items = new string[] { "NewFolder", "Upload", "Cut", "Copy", "Paste", "Move", "Delete", "Download", "Rename", "SortBy", "Refresh", "Selection", "View", "Details" };
+    string[] files = new string[] { "Open", "|", "Cut", "Copy", "Move", "|", "Delete", "Download", "Rename", "|", "Details" };
+    string[] folder = new string[] { "Open", "|", "Cut", "Copy", "Paste", "Move", "|", "Delete", "Rename", "Download", "|", "Details" };
+    string[] layout = new string[] { "SortBy", "View", "Refresh", "|", "Paste", "|", "NewFolder", "Upload", "|", "Details", "|", "SelectAll" };
+}
+<div class=" control-section">
+    <div class="sample-container">
+        <!--  Filemanager control declaration -->
+        <ejs-filemanager id="file" beforeMove="onBeforeMove" move="onMove">
+            <e-filemanager-ajaxsettings url="/Home/FileOperations"
+                                        downloadUrl="/Home/Download"
+                                        uploadUrl="/Home/Upload"
+                                        getImageUrl="/Home/GetImage">
+            </e-filemanager-ajaxsettings>
+            <e-filemanager-toolbarsettings items="items">
+            </e-filemanager-toolbarsettings>
+            <e-filemanager-contextmenusettings file="files" folder="folder" layout="layout">
+            </e-filemanager-contextmenusettings>
+        </ejs-filemanager>
+        <!-- end of File Manager control -->
+    </div>
+</div>
+<script>
+    // Triggers before the move operation starts.
+    function onBeforeMove(args) {
+        console.log("beforeMove triggered", {
+            itemData: args.itemData,
+            path: args.path,
+            targetPath: args.targetPath,
+            isCopy: args.isCopy
+        });
+        // Set args.cancel = true to prevent the move operation.
+    }
+    // Triggers after the move operation completes successfully.
+    function onMove(args) {
+        console.log("move triggered", {
+            itemData: args.itemData,
+            path: args.path,
+            targetPath: args.targetPath,
+            isCopy: args.isCopy
+        });
+    }
+</script>
