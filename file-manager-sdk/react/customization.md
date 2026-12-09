@@ -25,7 +25,7 @@ The File Manager component allows customizing its functionalities like, context 
 
 ## Context menu customization
 
-The context menu settings like, items to be displayed on files, folders and layout click and visibility can be customized using [contextMenuSettings](https://ej2.syncfusion.com/react/documentation/api/file-manager#contextmenusettings) property. For the Move command, see [Move](./move).
+The context menu settings like, items to be displayed on files, folders and layout click and visibility can be customized using [contextMenuSettings](https://ej2.syncfusion.com/react/documentation/api/file-manager#contextmenusettings) property.
 
 {% tabs %}
 {% highlight js tabtitle="app.jsx" %}
@@ -247,7 +247,7 @@ For every operation in File Manager, ajax request will be sent to the server whi
 
  {% previewsample "https://help.syncfusion.com/code-snippet/file-manager-sdk/react/persistence-cs1" %}
 
->**Note:** The files of the current folder opened in the File Manager can be refreshed programatically by calling the [refreshFiles](https://ej2.syncfusion.com/react/documentation/api/file-manager#refreshfiles) method.
+>**Note:** The files of the current folder opened in the File Manager can be refreshed programmatically by calling the [refreshFiles](https://ej2.syncfusion.com/react/documentation/api/file-manager#refreshfiles) method.
 
 ## Specifying the Current Path of the File Manager
 

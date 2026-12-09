@@ -4,7 +4,6 @@ title: Customization in TypeScript File Manager | Syncfusion
 description: Learn how to customize the TypeScript File Manager context menu, toolbar, navigation pane, upload, and tooltip using built-in APIs.
 control: File Manager
 platform: file-manager-sdk
-publishingplatform: file-manager-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/file-manager-sdk
 appliesto: UI Component Suite, File Manager SDK
@@ -26,7 +25,7 @@ The File Manager component allows customizing features such as context menu, sea
 
 ## Context menu customization
 
-Context menu settings—such as the items displayed for files, folders, and layout interactions, as well as visibility—can be customized using the [`contextMenuSettings`](../api/file-manager#contextmenusettings) property. For the Move command, see [Move](./move).
+Context menu settings—such as the items displayed for files, folders, and layout interactions, as well as visibility—can be customized using the [`contextMenuSettings`](../api/file-manager#contextmenusettings) property.
 
 {% if page.publishingplatform == "typescript" %}
 
