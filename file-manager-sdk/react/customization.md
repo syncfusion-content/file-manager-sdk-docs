@@ -255,7 +255,7 @@ The current path of the File Manager can be specified initially or dynamically u
 
 The following code snippet demonstrates specifying the current path in File Manager on rendering.
 
-**src/App.tsx**
+**src/App.ts**
 
 {% raw %}
 
@@ -279,7 +279,7 @@ export default App;
 ```
 {% endraw %}
 
-**src/App.jsx**
+**src/App.js**
 
 {% raw %}
 ```ts
