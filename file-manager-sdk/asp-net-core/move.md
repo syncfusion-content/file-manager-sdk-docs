@@ -11,7 +11,7 @@ appliesto: UI Component Suite, File Manager SDK
 
 # Move in ASP.NET Core File Manager
 
-The **Move** command relocates the selected files and folders to a destination folder that you choose in a **Move** dialog. Unlike Cut and Paste, you do not have to navigate to the destination first: you pick the destination folder in the dialog and confirm. Move works on files, folders, and multiple selected items, and is available from the toolbar and the context menu.
+The **Move** command relocates the selected files and folders to a destination folder that you choose in a **Move** dialog. Unlike Cut and Paste, you do not have to navigate to the destination folder. Instead, you pick the destination folder in the dialog and confirm. Move works on files, folders, and multiple selected items, and is available from the toolbar and the context menu.
 
 ## How Move works
 
