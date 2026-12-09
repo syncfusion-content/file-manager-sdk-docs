@@ -133,16 +133,6 @@ The events are bound to the Blazor File Manager using the **FileManagerEvents** 
 
 ```
 
-## Localization
-
-The Move dialog texts (`Header-Move`, `Button-Move`, `Move-Folder-Empty`) are localizable. The sentences in the duplicate-name prompt are fixed English text and cannot be localized.
-
-## Notes and limitations
-
-> The **Move** button in the dialog is unavailable for the item itself, its sub folders, and its current folder.
-
-> If the move operation fails, an error dialog is shown. See the service requirements for `FileManagerAjaxSettings` and flat-data (`OnRead`) mode in [How Move works](#how-move-works).
-
 ## See also
 
 * [Toolbar](./toolbar)

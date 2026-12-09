@@ -52,32 +52,6 @@ Both events provide the following arguments:
 
 See the API reference for the complete argument list.
 
-## Localization
-
-The following keys customize the Move texts and the duplicate-name prompt. See [Localization](./localization) for the other keys.
-
-|Key|Default text|
-|----|----|
-|Move|Move|
-|Tooltip-Move|Move|
-|Header-Move|Move {0} item to {1}|
-|Button-Move|Move|
-|Move-Folder-Empty|No folders available|
-|Header-Duplicate|File/Folder exists|
-|Content-Duplicate-Single|Moving 1 item from {0} to {1}.|
-|Content-Duplicate-Single-Detail|The destination already has a file named {0}.|
-|Content-Duplicate-Multiple|Moving {0} items from {1} to {2}.|
-|Content-Duplicate-Multiple-Detail|The destination contains {0} files with identical names.|
-|Button-MoveAndRename|Move and rename|
-|Button-Skip|Skip|
-|Button-Cancel|Cancel|
-
-## Notes and limitations
-
-> The **Move** button in the dialog is unavailable for the item itself, its sub folders, and its current folder.
-
-> Move is applied in the File Manager after the server returns a successful response; if the server fails the operation, an error dialog is shown.
-
 ## See also
 
 * [Customization (toolbar and context menu)](./customization)
