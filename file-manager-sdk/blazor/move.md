@@ -19,6 +19,8 @@ The **Move** command relocates the selected files and folders to a destination f
 3. In the **Move** dialog, select the destination folder.
 4. Click **Move**. The items appear in the destination folder.
 
+Keep in mind:
+
 * The **Move** toolbar item appears only when at least one item is selected.
 * Move is not available when the selected items come from different parent folders. The toolbar item is disabled.
 
@@ -93,7 +95,7 @@ The events are bound to the Blazor File Manager using the **FileManagerEvents** 
 |Cancel|Set to `true` to cancel the operation.|
 |Files|Details of the items being moved.|
 |Path|Current folder path.|
-|TargetPath|Destination folder path. It can be `null` for some operations.|
+|TargetPath|Destination folder path. It is `null` when no target path is passed for the operation.|
 |TargetData|Details of the destination folder.|
 |IsCopy|Indicates whether the action is a copy. It is `false` for Move.|
 |RenameFiles|Names of the items to rename when the destination has items with the same name.|
@@ -139,7 +141,7 @@ The Move dialog texts (`Header-Move`, `Button-Move`, `Move-Folder-Empty`) are lo
 
 > The **Move** button in the dialog is unavailable for the item itself, its sub folders, and its current folder.
 
-> When [FileManagerAjaxSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.FileManager.FileManagerAjaxSettings.html) is used, the service must support the move operation. In flat-data mode (`OnRead`), the component handles the duplicate check itself. If the operation fails, an error dialog is shown.
+> If the move operation fails, an error dialog is shown. See the service requirements for `FileManagerAjaxSettings` and flat-data (`OnRead`) mode in [How Move works](#how-move-works).
 
 ## See also
 
