@@ -52,6 +52,7 @@ The following table provides the default context menu item and the corresponding
         <td>
             <ul>
                 <li>Open</li>
+                <li>Move</li>
                 <li>Delete</li>
                 <li>Rename</li>
                 <li>Downloads</li>
@@ -69,6 +70,7 @@ The following table provides the default context menu item and the corresponding
         <td>
             <ul>
                 <li>Open</li>
+                <li>Move</li>
                 <li>Delete</li>
                 <li>Rename</li>
                 <li>Downloads</li>

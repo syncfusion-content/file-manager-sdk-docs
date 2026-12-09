@@ -106,7 +106,7 @@ Moreover, the table below displays the basic operations in the Blazor File Manag
 |search|Searches for items matching the search string in the current and child directories.|
 |details|Gets the detail of the selected item(s) from the file server.|
 |copy|Copy the selected file or folder in the file system.|
-|move|Cut the selected file or folder in the file server.|
+|move|Cut the selected file or folder in the file server. See [Move](./move).|
 |upload|Upload files to the current path or directory in the file system.|
 |download|Downloads the file from the server and the multiple files can be downloaded as ZIP files.|
 
@@ -168,7 +168,7 @@ In the Blazor File Manager component, you are able to [search](https://help.sync
 
 ### Cut, Copy, and Paste
 
-You can perform the **cut**, **copy**(https://blazor.syncfusion.com/documentation/file-manager/file-operations#copying-files-and-folders), and **paste** operation for the files and folders in the Blazor File Manager component with the help of the Toolbar items button or by using Context Menu items.
+You can perform the **cut**, **copy**(https://blazor.syncfusion.com/documentation/file-manager/file-operations#copying-files-and-folders), and **paste** operation for the files and folders in the Blazor File Manager component with the help of the Toolbar items button or by using Context Menu items. To relocate items by choosing the destination folder in a dialog instead, use the **Move** command. See [Move](./move).
 
 Refer to the [Toolbar](https://help.syncfusion.com/file-manager-sdk/blazor/toolbar)and [Context Menu](https://help.syncfusion.com/file-manager-sdk/blazor/context-menu) sections to learn more about the items that are present in the Toolbar and Context Menu.
 

@@ -19,13 +19,21 @@ The **Move** command relocates the selected files and folders to a destination f
 3. In the **Move** dialog, select the destination folder.
 4. Click **Move**. The items appear in the destination folder.
 
+* The **Move** toolbar item appears only when at least one item is selected.
+* Move is not available when the selected items come from different parent folders. The toolbar item is disabled.
+
 The following behavior applies in the dialog:
 
 * The **Move** button is unavailable when the selected destination is not valid: the item itself, one of its sub folders, or the folder that already contains it.
-* If the destination already has an item with the same name, a duplicate-name prompt appears. Choose **Move and rename** to move the item with a new name, or skip it.
+* The dialog has a **Back** button for going up one folder. It is disabled at the root.
+* The dialog header follows the current folder, for example "Move {0} item to {1}". The item itself and its sub folders are shown as disabled in the tree.
+* If the destination already has items with the same name, a duplicate-name prompt appears:
+  * One conflicting name shows "The destination already has a file named X."
+  * Several conflicts show "The destination contains N files with identical names."
+  * **Move and rename** and **Skip** apply to all conflicts at once, and the footer has only **Cancel**.
 * If the dialog has no folders to show, it displays the message "No folders available".
 
-> The file service provider must support the [`move`](./file-operations#moving-files-and-folders) file operation. See [File Operations](./file-operations) for the request and response details.
+> When [FileManagerAjaxSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.FileManager.FileManagerAjaxSettings.html) is used, the file service provider must support the [`move`](./file-operations#moving-files-and-folders) file operation. See [File Operations](./file-operations) for the request and response details. In flat-data mode (`OnRead`), the component handles the duplicate check itself.
 
 ## Configuration
 
@@ -85,7 +93,7 @@ The events are bound to the Blazor File Manager using the **FileManagerEvents** 
 |Cancel|Set to `true` to cancel the operation.|
 |Files|Details of the items being moved.|
 |Path|Current folder path.|
-|TargetPath|Destination folder path.|
+|TargetPath|Destination folder path. It can be `null` for some operations.|
 |TargetData|Details of the destination folder.|
 |IsCopy|Indicates whether the action is a copy. It is `false` for Move.|
 |RenameFiles|Names of the items to rename when the destination has items with the same name.|
@@ -123,11 +131,15 @@ The events are bound to the Blazor File Manager using the **FileManagerEvents** 
 
 ```
 
+## Localization
+
+The Move dialog texts (`Header-Move`, `Button-Move`, `Move-Folder-Empty`) are localizable. The sentences in the duplicate-name prompt are fixed English text and cannot be localized.
+
 ## Notes and limitations
 
 > The **Move** button in the dialog is unavailable for the item itself, its sub folders, and its current folder.
 
-> Move is applied in the File Manager after the server returns a successful response; if the server fails the operation, an error dialog is shown.
+> When [FileManagerAjaxSettings](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.FileManager.FileManagerAjaxSettings.html) is used, the service must support the move operation. In flat-data mode (`OnRead`), the component handles the duplicate check itself. If the operation fails, an error dialog is shown.
 
 ## See also
 
