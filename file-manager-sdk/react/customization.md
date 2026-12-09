@@ -25,7 +25,7 @@ The File Manager component allows customizing its functionalities like, context 
 
 ## Context menu customization
 
-The context menu settings like, items to be displayed on files, folders and layout click and visibility can be customized using [contextMenuSettings](https://ej2.syncfusion.com/react/documentation/api/file-manager#contextmenusettings) property.
+The context menu settings like, items to be displayed on files, folders and layout click and visibility can be customized using [contextMenuSettings](https://ej2.syncfusion.com/react/documentation/api/file-manager#contextmenusettings) property. For the Move command, see [Move](./move).
 
 {% tabs %}
 {% highlight js tabtitle="app.jsx" %}

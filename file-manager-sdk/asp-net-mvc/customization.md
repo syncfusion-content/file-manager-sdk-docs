@@ -25,7 +25,7 @@ The File Manager control allows customizing its functionalities such as context 
 
 ## Context menu customization
 
-The context menu settings, such as items to be displayed on files, folders, layout click, and visibility, can be customized using the `contextMenuSettings` property.
+The context menu settings, such as items to be displayed on files, folders, layout click, and visibility, can be customized using the `contextMenuSettings` property. For the Move command, see [Move](./move).
 
 {% tabs %}
 {% highlight razor tabtitle="CSHTML" %}

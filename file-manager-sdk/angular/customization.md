@@ -29,7 +29,7 @@ The following customization options are available in the File Manager component:
 
 ## Context menu customization
 
-The context menu settings, such as items to be displayed on files, folders, and layout, as well as click behavior and visibility, can be customized using the [contextMenuSettings](https://ej2.syncfusion.com/angular/documentation/api/file-manager#contextmenusettings) property.
+The context menu settings, such as items to be displayed on files, folders, and layout, as well as click behavior and visibility, can be customized using the [contextMenuSettings](https://ej2.syncfusion.com/angular/documentation/api/file-manager#contextmenusettings) property. For the Move command, see [Move](./move).
 
 {% tabs %}
 {% highlight ts tabtitle="app.component.ts" %}

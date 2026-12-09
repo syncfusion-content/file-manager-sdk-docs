@@ -25,7 +25,7 @@ The [Vue File Manager](https://www.syncfusion.com/vue-components/vue-file-manage
 
 ## Context menu customization
 
-Customize the context menu items shown for files, folders, and layout clicks using the [contextMenuSettings](https://ej2.syncfusion.com/vue/documentation/api/file-manager#contextmenusettings) property.
+Customize the context menu items shown for files, folders, and layout clicks using the [contextMenuSettings](https://ej2.syncfusion.com/vue/documentation/api/file-manager#contextmenusettings) property. For the Move command, see [Move](./move).
 
 {% tabs %}
 {% highlight html tabtitle="Composition API (~/src/App.vue)" %}
