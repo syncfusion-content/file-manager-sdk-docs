@@ -33,39 +33,6 @@ The following behavior applies in the dialog:
 
 Move is included in the default toolbar items and in the default context menu for files and folders. To show or hide it, add or remove `Move` in the [`toolbarSettings.items`](../api/file-manager#toolbarsettings), [`contextMenuSettings.file`](../api/file-manager#contextmenusettings), and `contextMenuSettings.folder` properties.
 
-{% if page.publishingplatform == "typescript" %}
-
- {% tabs %}
-{% highlight ts tabtitle="index.ts" %}
-{% include code-snippet/file-manager-sdk/javascript/move-cs1/index.ts %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/file-manager-sdk/javascript/move-cs1/index.html %}
-{% endhighlight %}
-{% highlight css tabtitle="index.css" %}
-{% include code-snippet/file-manager-sdk/javascript/move-cs1/index.css %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/file-manager-sdk/javascript/move-cs1" %}
-
-{% elsif page.publishingplatform == "javascript" %}
-
-{% tabs %}
-{% highlight js tabtitle="index.js" %}
-{% include code-snippet/file-manager-sdk/javascript/move-cs1/index.js %}
-{% endhighlight %}
-{% highlight html tabtitle="index.html" %}
-{% include code-snippet/file-manager-sdk/javascript/move-cs1/index.html %}
-{% endhighlight %}
-{% highlight css tabtitle="index.css" %}
-{% include code-snippet/file-manager-sdk/javascript/move-cs1/index.css %}
-{% endhighlight %}
-{% endtabs %}
-
-{% previewsample "https://help.syncfusion.com/code-snippet/file-manager-sdk/javascript/move-cs1" %}
-{% endif %}
-
 ## Events
 
 * [`beforeMove`](../api/file-manager#beforemove) - Triggered before the move operation starts. Inspect the event arguments or set `args.cancel` to `true` inside `beforeMove` to prevent the move operation.
@@ -84,7 +51,7 @@ Both events provide the following arguments:
 |targetData|Details of the destination folder.|
 |isCopy|Indicates whether the action is a copy. It is `false` for Move.|
 
-See the API reference for the complete argument list. In the sample above, both `beforeMove` and `move` log their event arguments to the console so you can verify the event lifecycle.
+See the API reference for the complete argument list.
 
 ## Localization
 
