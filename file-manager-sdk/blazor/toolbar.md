@@ -24,6 +24,7 @@ Some common built-in toolbar items include:
 * `Refresh` - Specifies the array of string that is used to configure file items.
 * `View` - Specifies the array of string that is used to configure folder items.
 * `Details` - Specifies the array of string that is used to configure layout items.
+* `Move` - Moves the selected files or folders to a destination folder chosen in the Move dialog. See [Move](./move).
 
 ## Control Toolbar visibility
 
