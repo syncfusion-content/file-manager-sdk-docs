@@ -1,13 +1,13 @@
 ---
 layout: post
-title: WebMCP Tools for File Manager - Syncfusion
-description: Learn here about the WebMCP tools that enable AI agents to browse, manage, and automate file operations in the Syncfusion File Manager.
+title: WebMCP Tools for Blazor File Manager - Syncfusion
+description: Learn here about the WebMCP tools that enable AI agents to browse, manage, and automate file operations in the Syncfusion Blazor File Manager.
 platform: file-manager-sdk
 control: File Manager
 documentation: ug
 ---
 
-# WebMCP Tools for File Manager SDK
+# WebMCP Tools for Blazor File Manager
 
 **WebMCP** (Model Context Protocol) brings AI automation capabilities directly into the Syncfusion® File Manager. Instead of AI agents attempting to read the DOM or simulate user clicks, web pages explicitly declare their capabilities through structured tool definitions — giving agents reliable, deterministic ways to interact with applications.
 
@@ -21,8 +21,8 @@ WebMCP is a proposed web standard that enables web applications to expose functi
 
 ### Key Concepts
 
-- **Tool**: A JavaScript function with schema definitions that agents can invoke
-- **ModelContext**: The browser API (`document.modelContext`) that manages tool registration and invocation
+- **Tool**: A structured capability with schema definitions that agents can invoke; in Blazor, tools are declared in `FileManagerWebMcpSettings` and handled in C# in `OnWebMcpExecute`, while the component handles browser-side registration
+- **ModelContext**: The browser API (`document.modelContext`) that manages tool registration and invocation, handled automatically by the component
 - **Schema**: JSON Schema definitions describing tool inputs, outputs, and constraints
 - **Agent**: An autonomous assistant (LLM-powered) that can understand goals and invoke registered tools to accomplish tasks
 
@@ -30,13 +30,11 @@ WebMCP is a proposed web standard that enables web applications to expose functi
 
 WebMCP is currently available:
 
-- Behind a feature flag in Chromium-based browsers (Chrome, Edge, Brave, etc.)
+- In Chromium-based browsers (Chrome, Edge, Brave, etc.) with the WebMCP origin trial or `chrome://flags/#enable-webmcp` enabled
 - Experimental status; API and browser behavior may change as the standard evolves
-- Requires secure context (HTTPS or localhost) for development and cross-origin scenarios
+- Requires secure context (HTTPS or localhost) and an interactive render mode in Blazor (static SSR does not register tools)
 
-For local development, enable **WebMCP for testing** via `chrome://flags/`.
-
-> Note: WebMCP is an experimental browser standard. The API and behavior may change as the standard evolves. The Syncfusion File Manager WebMCP integration is a preview feature.
+> Note: WebMCP is an experimental browser standard. The API and behavior may change as the standard evolves. The Syncfusion Blazor File Manager WebMCP integration is a preview feature.
 
 ## Why Use WebMCP for File Manager?
 
@@ -45,7 +43,7 @@ Syncfusion File Manager integration with WebMCP provides significant benefits fo
 ### Key Benefits
 
 - **Universal Tool Access** — AI agents, LLMs, and any MCP-compatible client can discover and invoke file operations
-- **Zero Custom Integration** — Set `EnableWebMcp="true"` on the Blazor File Manager, and all tool registration, schema binding, and life cycle management is automatic
+- **Zero Custom Integration** — Set `EnableWebMcp="true"` on the Blazor File Manager (using an interactive render mode, as static SSR does not register tools), and all tool registration, schema binding, and life cycle management is automatic
 - **Schema-Validated I/O** — Every tool includes JSON Schema for inputs and outputs, eliminating hallucination and enabling AI clients to validate data reliably
 - **Controlled Execution** — Write operations can trigger user confirmation dialogs when `ShowConfirmationDialog` is set to `true` in the `OnWebMcpExecute` event. Applications can use this event to audit, restrict, or cancel any operation
 - **Multi-Instance Friendly** — Unique prefixes per File Manager prevent tool-name collisions when multiple instances share a page
@@ -69,11 +67,7 @@ When you invoke a WebMCP tool, the following happens behind the scenes:
 
 ## Integration
 
-WebMCP integrates into the Syncfusion Blazor File Manager. Use the platform guide below to get started with setup instructions, API references, code examples, and sample prompts.
-
-### Supported Platforms
-
-- [WebMCP Integration for Blazor File Manager](../blazor/webmcp) — Blazor-based File Manager
+WebMCP integrates into the Syncfusion Blazor File Manager. See the [WebMCP Integration for Blazor File Manager](../blazor/webmcp) guide for setup instructions, API references, code examples, and sample prompts.
 
 ## Common Use Cases
 
@@ -99,7 +93,7 @@ Example: "Download the three files I have selected."
 
 Navigate between folders, open items, and filter files by criteria.
 
-Example: "Go back to the previous folder and filter files larger than 10 MB."
+Example: "Go back to the previous folder and filter files whose name contains 'report'."
 
 ## Supported Features
 
