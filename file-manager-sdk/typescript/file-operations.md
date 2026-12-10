@@ -4,7 +4,6 @@ title: File Operations in TypeScript File Manager | Syncfusion
 description: Learn how to perform file operations in the TypeScript File Manager, including read, create, delete, rename, copy, move, upload, and download.
 control: File Manager
 platform: file-manager-sdk
-publishingplatform: file-manager-sdk
 documentation: ug
 domainurl: https://help.syncfusion.com/file-manager-sdk
 appliesto: UI Component Suite, File Manager SDK
@@ -25,7 +24,7 @@ The following table summarizes the core file operations and their functions.
 |search|Search for items matching a search string within the current directory and its children.|
 |details|Retrieve details for the selected item(s).|
 |copy|Copy the selected files or folders.|
-|move|Cut (move) the selected files or folders.|
+|move|Cut (move) the selected files or folders. See [Move](./move).|
 |upload|Upload files to the current path or directory.|
 |download|Download files from the server; multiple files may be returned as a ZIP archive.|
 
@@ -918,6 +917,7 @@ The File Manager has several menu buttons to access the file operations. The lis
 |Refresh| Initiates the read operation for the current directory and displays the updated directory content.|
 |NewFolder| Opens the new folder dialog box to receive the name for the new folder.|
 |Rename| Opens the rename dialog box to receive the new name for the selected item.|
+|Move| Opens the Move dialog to pick a destination folder for the selected items.|
 |Delete| Opens the delete dialog box to confirm the removal of the selected items from the file system.|
 |Upload| Opens the upload box to select the items to upload to the file system.|
 |Download| Downloads the selected item(s).|
@@ -935,8 +935,8 @@ The following table provides the toolbar buttons that appear based on the select
 | Selected Items Count | Left Section | Right Section |
 |----------------------|--------------|---------------|
 | `0` (none of the item) | • SortBy<br>• Refresh<br>• NewFolder<br>• Upload | • View<br>• Details |
-| `1` (single item selected) | • Delete<br>• Download<br>• Rename | • Selected items count<br>• View<br>• Details |
-| `>1` (multiple selection) | • Delete<br>• Download | • Selected items count<br>• View<br>• Details |
+| `1` (single item selected) | • Move<br>• Delete<br>• Download<br>• Rename | • Selected items count<br>• View<br>• Details |
+| `>1` (multiple selection) | • Move<br>• Delete<br>• Download | • Selected items count<br>• View<br>• Details |
 
 ### Context menu
 
@@ -945,8 +945,8 @@ The following table provides the default context menu item and the corresponding
 | Menu Name | Menu Items | Target |
 |-----------|------------|--------|
 | Layout | • SortBy<br>• View<br>• Refresh<br>• NewFolder<br>• Upload<br>• Details<br>• Select all | • Empty space in the view section (details view and large icon view area).<br>• Empty folder content. |
-| Folders | • Open<br>• Delete<br>• Rename<br>• Downloads<br>• Details | • Folders in treeview, details view, and large icon view. |
-| Files | • Open<br>• Delete<br>• Rename<br>• Downloads<br>• Details | • Files in details view and large icon view. |
+| Folders | • Open<br>• Move<br>• Delete<br>• Rename<br>• Downloads<br>• Details | • Folders in treeview, details view, and large icon view. |
+| Files | • Open<br>• Move<br>• Delete<br>• Rename<br>• Downloads<br>• Details | • Files in details view and large icon view. |
 
 ## Ajax Settings Configuration
 

@@ -26,7 +26,7 @@ The following table outlines the fundamental operations supported by the File Ma
 |search|Searches for items matching the specified criteria in current and child directories.|
 |details|Retrieves detailed information about selected item(s) from the file server.|
 |copy|Copies selected files or folders in the file system.|
-|move|Cuts selected files or folders for relocation in the file server.|
+|move|Cuts selected files or folders for relocation in the file server. See [Move](./move).|
 |upload|Uploads files to the current directory in the file system.|
 |download|Downloads selected files from the server (multiple files are downloaded as ZIP files).|
 
@@ -903,6 +903,7 @@ The File Manager includes various menu buttons for accessing file operations. Th
 |Refresh| Initiates the read operation for the current directory and displays the updated directory content|
 |NewFolder| Opens the new folder dialog box to receive the name for the new folder|
 |Rename| Opens the rename dialog box to receive the new name for the selected item|
+|Move| Opens the Move dialog to pick a destination folder for the selected items.|
 |Delete| Opens the delete dialog box to confirm the removal of the selected items from the file system|
 |Upload| Opens the upload box to select the items to upload to the file system|
 |Download| Downloads the selected item(s)|
@@ -945,6 +946,7 @@ The following table shows which toolbar buttons appear based on selection state:
         <td>`1` (single item selected)</td>
         <td>
             <ul>
+                <li>Move</li>
                 <li>Delete</li>
                 <li>Download</li>
                 <li>Rename</li>
@@ -962,6 +964,7 @@ The following table shows which toolbar buttons appear based on selection state:
         <td>`>1` (multiple selection)</td>
         <td>
             <ul>
+                <li>Move</li>
                 <li>Delete</li>
                 <li>Download</li>
             </ul>
@@ -1012,6 +1015,7 @@ The following table shows the default context menu items and their corresponding
         <td>
             <ul>
                 <li>Open</li>
+                <li>Move</li>
                 <li>Delete</li>
                 <li>Rename</li>
                 <li>Downloads</li>
@@ -1029,6 +1033,7 @@ The following table shows the default context menu items and their corresponding
         <td>
             <ul>
                 <li>Open</li>
+                <li>Move</li>
                 <li>Delete</li>
                 <li>Rename</li>
                 <li>Downloads</li>

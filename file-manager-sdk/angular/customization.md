@@ -218,7 +218,7 @@ For every operation in File Manager, ajax request will be sent to the server whi
   
 {% previewsample "https://help.syncfusion.com/samples/file-manager-sdk/angular/persistence-cs1" %}
 
->**Note:** The files of the current folder opened in the File Manager can be refreshed programatically by calling [refreshFiles](https://ej2.syncfusion.com/angular/documentation/api/file-manager#refreshfiles) method.
+>**Note:** The files of the current folder opened in the File Manager can be refreshed programmatically by calling [refreshFiles](https://ej2.syncfusion.com/angular/documentation/api/file-manager#refreshfiles) method.
 
 ## Specifying the current path of the File Manager
 
