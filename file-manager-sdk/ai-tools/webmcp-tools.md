@@ -45,9 +45,9 @@ Syncfusion File Manager integration with WebMCP provides significant benefits fo
 ### Key Benefits
 
 - **Universal Tool Access** — AI agents, LLMs, and any MCP-compatible client can discover and invoke file operations
-- **Zero Custom Integration** — Inject the `WebMcpFileManager` module, set `enableWebMcp: true`, and all tool registration, schema binding, and life cycle management is automatic
+- **Zero Custom Integration** — Set `EnableWebMcp="true"` on the Blazor File Manager, and all tool registration, schema binding, and life cycle management is automatic
 - **Schema-Validated I/O** — Every tool includes JSON Schema for inputs and outputs, eliminating hallucination and enabling AI clients to validate data reliably
-- **Controlled Execution** — Write operations can trigger user confirmation dialogs when the `showConfirmationDialog` property is enabled in the `beforeWebMcpToolExecute` event. Applications can use this event to audit, restrict, or cancel any operation
+- **Controlled Execution** — Write operations can trigger user confirmation dialogs when `ShowConfirmationDialog` is set to `true` in the `OnWebMcpExecute` event. Applications can use this event to audit, restrict, or cancel any operation
 - **Multi-Instance Friendly** — Unique prefixes per File Manager prevent tool-name collisions when multiple instances share a page
 - **Native Integration** — Write tools participate in File Manager's built-in file operation pipelines and clean up automatically on component destruction
 - **Real-Time Feedback** — Tools return immediate structured responses so agents can confirm or chain the next action
@@ -60,25 +60,20 @@ Understanding how WebMCP processes your request helps you write better prompts a
 
 When you invoke a WebMCP tool, the following happens behind the scenes:
 
-1. **Tool Discovery** — Retrieve available tool schemas via `getWebMcpTools()`
+1. **Tool Discovery** — Retrieve available tool schemas via `GetWebMcpToolsAsync`
 2. **Tool Registration** — Register tools on `document.modelContext` with unique prefixes
 3. **Tool Invocation** — AI Agent calls tool via `document.modelContext`
-4. **Adapter Routing** — WebMcpAdapter strips prefix and fires `beforeWebMcpToolExecute` event
-5. **Confirmation & Execution** — Write tools are confirmed through `beforeWebMcpToolExecute`, while read tools execute immediately
+4. **Event Routing** — The component strips the prefix and fires the `OnWebMcpExecute` event
+5. **Confirmation & Execution** — Write tools are confirmed through `OnWebMcpExecute` when `ShowConfirmationDialog` is `true`, while read tools execute immediately
 6. **Response Formatting** — Returns structured response with success or error
 
 ## Integration
 
-WebMCP integrates seamlessly into Syncfusion File Manager applications across all major platforms. Choose your framework below to get started with platform-specific setup instructions, API references, code examples, and sample prompts.
+WebMCP integrates into the Syncfusion Blazor File Manager. Use the platform guide below to get started with setup instructions, API references, code examples, and sample prompts.
 
 ### Supported Platforms
 
 - [WebMCP Integration for Blazor File Manager](../blazor/webmcp) — Blazor-based File Manager
-- [WebMCP Integration for React File Manager](../react/webmcp) — React-based File Manager
-- [WebMCP Integration for Angular File Manager](../angular/webmcp) — Angular-based File Manager
-- [WebMCP Integration for Vue File Manager](../vue/webmcp) — Vue.js-based File Manager
-- [WebMCP Integration for TypeScript File Manager](../typescript/webmcp) — TypeScript/ES6 File Manager
-- [WebMCP Integration for JavaScript File Manager](../javascript/webmcp) — Vanilla JavaScript/ES5 File Manager
 
 ## Common Use Cases
 
@@ -113,14 +108,13 @@ WebMCP tools for the File Manager are organized into the following categories:
 | Category | Tools | Example |
 |----------|-------|---------|
 | Selection | getSelectedFiles, selectAll, clearSelection | Read selected items and control selection |
-| Current Path | getCurrentPath | Read the current folder path |
-| File System Operations | createFolder, renameItem, deleteItems | Create folders, rename and delete items |
+| File System Operations | createFolder, renameFile, deleteFiles | Create folders, rename and delete items |
 | Transfer | uploadFiles, downloadFiles | Upload and download files |
-| Navigation | navigateBackward, openFile, refreshFiles | Move between folders, open items and refresh the file list |
-| Search & Filter | searchFiles | Apply or clear a file filter |
-| User Interface | enableToolbarItems, disableToolbarItems, enableMenuItems, disableMenuItems, closeDialog, refreshLayout | Enable or disable menu and toolbar items, close dialogs and refresh layout |
+| Navigation | openFile, traverseBackward, refreshFiles, goToPage | Move between folders, open items, change page and refresh the file list |
+| Search & Filter | filterFiles, getAllFiles | Filter items by name and count the items in a folder |
+| User Interface | enableToolbarItems, disableToolbarItems, enableMenuItems, disableMenuItems, refreshLayout | Enable or disable menu and toolbar items and refresh layout |
 
-For the complete tool reference, see the [WebMCP Tools](../react/webmcp#file-manager-webmcp-tools) section in the platform integration guides.
+For the complete tool reference, see the [Supported tools](../blazor/webmcp#supported-tools) section in the Blazor integration guide.
 
 ## Writing Effective Prompts
 
