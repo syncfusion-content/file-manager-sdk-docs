@@ -168,7 +168,7 @@ The unified service uses the same endpoints for both storage providers. Set the 
 
 The following example shows a Blazor client that configures the `AjaxSettings` properties in a `.razor` file using the `SfFileManager` component:
 
-```razor
+```cshtml
 @using Syncfusion.Blazor.FileManager
 
 <div class="control-section">
