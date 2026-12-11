@@ -30,12 +30,12 @@ The following behavior applies in the dialog:
 
 ## Configuration
 
-Move is included in the default toolbar items and in the default context menu for files and folders. To show or hide it, add or remove `Move` in the [`toolbarSettings.items`](../api/file-manager#toolbarsettings), [`contextMenuSettings.file`](../api/file-manager#contextmenusettings), and `contextMenuSettings.folder` properties.
+Move is included in the default toolbar items and in the default context menu for files and folders. To show or hide it, add or remove `Move` in the [`toolbarSettings.items`](https://ej2.syncfusion.com/documentation/api/file-manager#toolbarsettings), [`contextMenuSettings.file`](https://ej2.syncfusion.com/documentation/api/file-manager#contextmenusettings), and `contextMenuSettings.folder` properties.
 
 ## Events
 
-* [`beforeMove`](../api/file-manager#beforemove) - Triggered before the move operation starts. Inspect the event arguments or set `args.cancel` to `true` inside `beforeMove` to prevent the move operation.
-* [`move`](../api/file-manager#move) - Triggered after the server responds to the move request (including when the server reports items with the same name, before the duplicate-name prompt).
+* [`beforeMove`](https://ej2.syncfusion.com/documentation/api/file-manager#beforemove) - Triggered before the move operation starts. Inspect the event arguments or set `args.cancel` to `true` inside `beforeMove` to prevent the move operation.
+* [`move`](https://ej2.syncfusion.com/documentation/api/file-manager#move) - Triggered after the server responds to the move request (including when the server reports items with the same name, before the duplicate-name prompt).
 
 > `beforeMove` and `move` are not specific to the **Move** command: they also fire for Cut/Copy and Paste, and for drag and drop, with `isCopy` set to `true` for Copy. A handler that should only react to Move cannot tell the Move dialog apart from Cut and Paste.
 
