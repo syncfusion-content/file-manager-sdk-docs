@@ -866,6 +866,16 @@ python -m uvicorn sample.asgi:application --port 8000
 
 > **Note:** This Django provider for the React File Manager component is intended for demonstration and evaluation only. Before using it, consult your security team and complete a security review.
 
+### Configuration
+
+Set these in your Django settings. `sample/sample/settings.py` sets `FILE_PROVIDER_ROOT`, and `sample/sample/views.py` shows `AccessRule` and per-request roles.
+
+| Setting | Description |
+|---------|-------------|
+| `FILE_PROVIDER_ROOT` | Required. The absolute path of the folder that the file manager shows. No item outside this folder can be read or changed. |
+| `FILE_PROVIDER_ACCESS_RULES` | Optional. A list of `AccessRule` objects that set what each path allows (read, write, upload, download and copy). With no rules, every item is allowed. |
+| `FILE_PROVIDER_ROLE` | Optional. The active role. A rule that names a role applies only when it matches this value. |
+
 ### Configuring File Manager UI
 
 After starting the Django application, it will be hosted at `http://localhost:8000`. Map the [`ajaxSettings`](https://ej2.syncfusion.com/react/documentation/api/file-manager/index-default#ajaxsettings) property of the File Manager component to the Django provider endpoints to manage files and folders.
