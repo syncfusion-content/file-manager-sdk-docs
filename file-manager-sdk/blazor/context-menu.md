@@ -16,6 +16,8 @@ The context menu items can be added for the files, folders, and layout in the [B
 * [Folder](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.FileManager.FileManagerContextMenuSettings.html#Syncfusion_Blazor_FileManager_FileManagerContextMenuSettings_Folder) - Specifies the array of string that is used to configure folder items.
 * [Layout](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.FileManager.FileManagerContextMenuSettings.html#Syncfusion_Blazor_FileManager_FileManagerContextMenuSettings_Layout) - Specifies the array of string that is used to configure layout items.
 
+For the Move command, see [Move](./move).
+
 The following table provides the default context menu item and the corresponding target areas.
 
 <!-- markdownlint-disable MD033 -->
@@ -50,6 +52,7 @@ The following table provides the default context menu item and the corresponding
         <td>
             <ul>
                 <li>Open</li>
+                <li>Move</li>
                 <li>Delete</li>
                 <li>Rename</li>
                 <li>Downloads</li>
@@ -67,6 +70,7 @@ The following table provides the default context menu item and the corresponding
         <td>
             <ul>
                 <li>Open</li>
+                <li>Move</li>
                 <li>Delete</li>
                 <li>Rename</li>
                 <li>Downloads</li>

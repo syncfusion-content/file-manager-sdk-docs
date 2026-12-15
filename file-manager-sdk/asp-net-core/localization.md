@@ -79,8 +79,20 @@ The File Manager can be localized to any culture by defining its texts and messa
 |Content-Multiple-Delete|Are you sure you want to delete these {0} files?|
 |Header-Folder-Delete|Delete Folder|
 |Content-Folder-Delete|Are you sure you want to delete this folder?|
-|Header-Duplicate|File exists|
-|Content-Duplicate| already exists. Are you sure you want to replace it?|
+|Header-Duplicate|File/Folder exists|
+|Content-Duplicate|{0} already exists. Do you want to rename and paste?|
+|Move|Move|
+|Tooltip-Move|Move|
+|Header-Move|Move {0} item to {1}|
+|Button-Move|Move|
+|Move-Folder-Empty|No folders available|
+|Content-Duplicate-Single|Moving 1 item from {0} to {1}.|
+|Content-Duplicate-Single-Detail|The destination already has a file named {0}.|
+|Content-Duplicate-Multiple|Moving {0} items from {1} to {2}.|
+|Content-Duplicate-Multiple-Detail|The destination contains {0} files with identical names.|
+|Button-MoveAndRename|Move and rename|
+|Button-Skip|Skip|
+|Button-Cancel|Cancel|
 |Header-Upload|Upload Files|
 |Error|Error|
 |Validation-Empty|The file or folder name cannot be empty.|
