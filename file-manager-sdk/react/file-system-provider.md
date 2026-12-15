@@ -26,6 +26,7 @@ The following file providers are added in EJ2 File Manager component.
 * [Firebase Realtime Database file system provider](#firebase-file-system-provider)
 * [IBM Cloud Object Storage provider](#ibm-cloud-object-storage-file-provider)
 * [OneDrive file system provider](#onedrive-file-system-provider)
+* [Django file system provider](#django-file-system-provider)
 
 ## Physical file system provider
 
@@ -837,3 +838,63 @@ export default App;
 {% endraw %}
 
 N> To learn more about file actions that can be performed with OneDrive file system provider, refer to this [link](https://github.com/SyncfusionExamples/onedrive-aspcore-file-provider#key-features).
+
+## Django file system provider
+
+### Introduction to Django
+
+The Django file system provider serves the server's file system to the React File Manager. It supports reading files, retrieving file details, downloading and uploading files, creating folders, deleting, copying, moving, and renaming files and folders, and searching.
+
+### Prerequisites
+
+Before you integrate the Django file system provider with the React File Manager component, ensure you have:
+
+- Python 3 and `pip`.
+- Django, Django REST Framework, `django-cors-headers`, and `uvicorn`.
+
+### Back end Setup
+
+Clone the [Django file system provider](https://github.com/SyncfusionExamples/django-file-provider), install its dependencies, and start the sample application:
+
+```bash
+git clone https://github.com/SyncfusionExamples/django-file-provider django-file-provider
+cd django-file-provider
+python -m pip install -r requirements.txt
+cd sample
+python -m uvicorn sample.asgi:application --port 8000
+```
+
+> **Note:** This Django provider for the React File Manager component is intended for demonstration and evaluation only. Before using it, consult your security team and complete a security review.
+
+### Configuring File Manager UI
+
+After starting the Django application, it will be hosted at `http://localhost:8000`. Map the [`ajaxSettings`](https://ej2.syncfusion.com/react/documentation/api/file-manager/index-default#ajaxsettings) property of the File Manager component to the Django provider endpoints to manage files and folders.
+
+{% raw %}
+
+```tsx
+import { FileManagerComponent } from '@syncfusion/ej2-react-filemanager';
+
+function App() {
+    const hostUrl = 'http://localhost:8000/';
+
+    return (
+        <div className="control-section">
+            <FileManagerComponent
+                id="file"
+                ajaxSettings={{
+                    url: hostUrl + 'api/DjangoProvider/FileOperations',
+                    downloadUrl: hostUrl + 'api/DjangoProvider/Download',
+                    uploadUrl: hostUrl + 'api/DjangoProvider/Upload',
+                    getImageUrl: hostUrl + 'api/DjangoProvider/GetImage'
+                }}
+            />
+        </div>
+    );
+}
+export default App;
+```
+
+{% endraw %}
+
+N> To learn more about file actions that can be performed with Django file system provider, refer to this [link](https://github.com/SyncfusionExamples/django-file-provider#key-features).
