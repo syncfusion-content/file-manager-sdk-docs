@@ -849,7 +849,7 @@ The Django file system provider serves the server's file system to the React Fil
 
 Before you integrate the Django file system provider with the React File Manager component, ensure you have:
 
-- Python 3 and `pip`.
+- Python 3.10 or later and `pip`.
 - Django, Django REST Framework, `django-cors-headers`, and `uvicorn`.
 
 ### Back end Setup
@@ -864,7 +864,7 @@ cd sample
 python -m uvicorn sample.asgi:application --port 8000
 ```
 
-> **Note:** This Django provider for the React File Manager component is intended for demonstration and evaluation only. Before using it, consult your security team and complete a security review.
+> **Note:** This Django provider for the React File Manager component is intended for demonstration and evaluation only. Before using it, consult your security team and complete a security review. The sample configures `django-cors-headers` with `CORS_ALLOW_ALL_ORIGINS = True` so the React application on another port can reach it; in your own project, list your application's origins in `CORS_ALLOWED_ORIGINS` instead.
 
 ### Configuration
 
