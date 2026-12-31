@@ -490,6 +490,12 @@ Blazor File Manager can be populated with local data that contains the list of o
 
 To render the root-level folder, specify the ParentID as null, or there is no need to specify the ParentID in the local list object.
 
+In addition to [ParentId](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.FileManager.FileManagerDirectoryContent.html#Syncfusion_Blazor_FileManager_FileManagerDirectoryContent_ParentId), the following properties of the [FileManagerDirectoryContent](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.FileManager.FileManagerDirectoryContent.html) class are used to maintain and render the folder hierarchy correctly:
+
+* [HasChild](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.FileManager.FileManagerDirectoryContent.html#Syncfusion_Blazor_FileManager_FileManagerDirectoryContent_HasChild) - Indicates whether a folder contains child folders and determines whether the expand/collapse icon is displayed in the navigation pane. Setting this to `true` renders the expand arrow next to the folder node in the tree view; set it to `false` for leaf folders and folders containing only files.
+* [FilterPath](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.FileManager.FileManagerDirectoryContent.html#Syncfusion_Blazor_FileManager_FileManagerDirectoryContent_FilterPath) - Specifies the parent folder path used to organize and filter items within the hierarchy.
+* [IsFile](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.FileManager.FileManagerDirectoryContent.html#Syncfusion_Blazor_FileManager_FileManagerDirectoryContent_IsFile) - Indicates whether the item represents a file (`true`) or a folder (`false`).
+
 {% tabs %}
 {% highlight razor %}
 
