@@ -870,10 +870,12 @@ python -m uvicorn sample.asgi:application --port 8000
 
 Set these in your Django settings. `sample/sample/settings.py` sets `FILE_PROVIDER_ROOT`, and `sample/sample/views.py` shows `AccessRule` and per-request roles.
 
+The sample overrides `get_access_rules` in `sample/sample/views.py`, so it ignores `FILE_PROVIDER_ACCESS_RULES` and `FILE_PROVIDER_ROLE`. When no `X-File-Role` header is supplied, the sample uses the `Document Manager` role, which makes the `Documents` folder read-only and blocks downloads from it. Remove the override to use the settings instead.
+
 | Setting | Description |
 |---------|-------------|
 | `FILE_PROVIDER_ROOT` | Required. The absolute path of the folder that the file manager shows. No item outside this folder can be read or changed. |
-| `FILE_PROVIDER_ACCESS_RULES` | Optional. A list of `AccessRule` objects that set what each path allows (read, write, upload, download and copy). With no rules, every item is allowed. |
+| `FILE_PROVIDER_ACCESS_RULES` | Optional. A list of `AccessRule` objects that set what each path allows (read, write, upload, download and copy). With no rules, every item is allowed. Rule paths match case-insensitively on every operating system, including Linux, where `Documents` and `documents` can be separate folders. |
 | `FILE_PROVIDER_ROLE` | Optional. The active role. A rule that names a role applies only when it matches this value. |
 
 ### Configuring File Manager UI
